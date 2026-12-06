@@ -1,0 +1,6 @@
+data/raw/
+data/db/
+data/tableau/
+data/processed/
+__pycache__/
+.venv/
