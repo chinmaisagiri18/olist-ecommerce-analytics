@@ -4,3 +4,4 @@ data/tableau/
 data/processed/
 __pycache__/
 .venv/
+analysis/results.pkl
