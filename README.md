@@ -48,7 +48,7 @@ SQLite  data/db/olist.db  (sql/01_schema.sql)
         │  sql/03_tableau_views.sql  reporting views
         │  src/04_export_tableau.py  export views to CSV
         ▼
-data/tableau/*.csv  ──►  Tableau Public (calculated fields, 4 dashboards, story)
+data/tableau/*.csv  ──►  Tableau Public dashboard
 ```
 
 ### 1. Data cleaning (Python, pandas)
@@ -122,13 +122,16 @@ one row per order with customer, cohort and RFM attributes, and one row per item
 seller attributes. In Tableau they are joined with a relationship on `order_id`, so each table
 aggregates at its own grain and order revenue is never double-counted.
 
-The workbook has four dashboards and a story:
+The Tableau dashboard puts the main story on one page:
 
-- **Executive overview:** KPI tiles, monthly trend with a metric switcher, revenue map by state,
-  top categories and payment mix. Clicking a state filters the whole page.
-- **Sales and products:** category Pareto, price vs satisfaction, and a weekday-by-hour heatmap.
-- **Delivery and customer experience:** review score by delivery delay, late rate by state and over time.
-- **Customers and retention:** RFM segments, monthly cohort retention matrix, and new vs returning customers.
+- **Headline KPIs:** revenue, orders, late-delivery rate and repeat-customer rate.
+- **Monthly revenue:** growth through 2017, then a plateau.
+- **Review score by delivery timing:** from 4.3 stars when early to 1.7 when 8+ days late.
+- **Late rate by state:** the 10 worst states, led by the Northeast.
+- **Repeat vs one-time customers:** revenue per customer, and customers by RFM segment.
+
+[tableau/dashboard_spec.md](tableau/dashboard_spec.md) lays out a fuller four-page version
+(executive overview, sales and products, delivery, retention) as the next iteration.
 
 Supporting files are in [tableau/](tableau): the [calculated fields](tableau/calculated_fields.md)
 (including LOD expressions for cohort size and table calculations for the Pareto), the
