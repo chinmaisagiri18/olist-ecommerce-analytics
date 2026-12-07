@@ -9,6 +9,8 @@ I built the full pipeline: ingesting and cleaning the raw data in **Python**, mo
 as a **SQL** star schema, analysing it with SQL window functions and pandas, and visualising
 the results in an interactive **Tableau** dashboard.
 
+**Live dashboard:** _Tableau Public link coming soon_ · **Findings:** [reports/findings.md](reports/findings.md)
+
 ## What I found
 
 Full write-up: [reports/findings.md](reports/findings.md) · Statistical tests: [analysis/README.md](analysis/README.md)
