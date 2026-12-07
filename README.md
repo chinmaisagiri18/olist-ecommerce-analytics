@@ -9,7 +9,7 @@ I built the full pipeline: ingesting and cleaning the raw data in **Python**, mo
 as a **SQL** star schema, analysing it with SQL window functions and pandas, and visualising
 the results in an interactive **Tableau** dashboard.
 
-**Live dashboard:** _Tableau Public link coming soon_ · **Findings:** [reports/findings.md](reports/findings.md)
+**Live dashboard:** [Tableau Public](https://public.tableau.com/views/Olist_Dashboard_17966155080130/OlistDashboard) · **Findings:** [reports/findings.md](reports/findings.md)
 
 ## What I found
 
